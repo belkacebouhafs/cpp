@@ -1,0 +1,3 @@
+/home/node1/dev/cpp/hello-cpp/build/CMakeFiles/hello.dir
+/home/node1/dev/cpp/hello-cpp/build/CMakeFiles/edit_cache.dir
+/home/node1/dev/cpp/hello-cpp/build/CMakeFiles/rebuild_cache.dir
